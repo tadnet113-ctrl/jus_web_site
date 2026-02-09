@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jem'S - Jus 100% naturels pressés à froid. Découvrez nos jus bio élaborés avec soin pour votre santé et bien-être à Yaoundé, Cameroun.">
+    <meta name="keywords" content="jus naturels, jus bio, pressés à froid, santé, bien-être, détox, Jemima, Yaoundé, Cameroun, jus frais">
+    <meta name="author" content="Jem'S Jus Naturels">
+    <title>Jem'S - Jus Naturels 100% Bio | La Santé dans le Verre</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset et Variables CSS */
+        :root {
+            --primary: #2ecc71;
+            --primary-dark: #27ae60;
+            --secondary: #f39c12;
+            --whatsapp: #25D366;
+            --whatsapp-dark: #128C7E;
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+            --text: #34495e;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --radius: 10px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text);
+            overflow-x: hidden;
+            background-color: var(--light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .text-primary {
+            color: var(--primary);
+        }
+
+        /* Boutons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            min-height: 48px;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(46, 204, 113, 0.6);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--whatsapp);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--whatsapp-dark);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            position: relative;
+            color: var(--dark);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.6)), url('images/jemima.jpeg') no-repeat center center/cover;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 20px 0;
+            z-index: 1000;
+            transition: var(--transition);
+            background-color: transparent;
+        }
+
+        nav.scrolled {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow);
+            padding: 15px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        nav.scrolled .logo,
+        nav.scrolled .nav-links a {
+            color: var(--dark);
+        }
+
+        nav.scrolled .burger div {
+            background-color: var(--dark);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Logo avec feuille verte */
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+            z-index: 1002;
+        }
+
+        .logo:hover {
+            transform: translateY(-2px);
+        }
+
+        /* La feuille est maintenant verte (couleur primaire) */
+        .logo i {
+            color: var(--primary); /* Feuille verte */
+        }
+
+        nav.scrolled .logo {
+            color: var(--dark);
+        }
+
+        nav.scrolled .logo i {
+            color: var(--primary); /* Feuille reste verte même quand la nav est scrolled */
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            font-size: 1rem;
+            padding: 5px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* MENU BURGER PROFESSIONNEL - NOUVEAU DESIGN */
+        .burger-btn {
+            display: none;
+            position: relative;
+            z-index: 1002;
+            width: 40px;
+            height: 40px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .burger-icon {
+            width: 30px;
+            height: 30px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+        }
+
+        .burger-line {
+            position: absolute;
+            width: 100%;
+            height: 3px;
+            background-color: var(--white);
+            border-radius: 3px;
+            transition: all 0.4s cubic-bezier(0.68, -0.6, 0.32, 1.6);
+        }
+
+        .burger-line:nth-child(1) {
+            transform: translateY(-8px);
+            width: 80%;
+            align-self: flex-start;
+        }
+
+        .burger-line:nth-child(2) {
+            width: 100%;
+        }
+
+        .burger-line:nth-child(3) {
+            transform: translateY(8px);
+            width: 60%;
+            align-self: flex-end;
+        }
+
+        /* Animation du burger quand actif */
+        .burger-btn.active .burger-line:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+            width: 100%;
+        }
+
+        .burger-btn.active .burger-line:nth-child(2) {
+            transform: scaleX(0);
+            opacity: 0;
+        }
+
+        .burger-btn.active .burger-line:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
+            width: 100%;
+        }
+
+        /* Menu mobile overlay - NOUVEAU DESIGN */
+        .menu-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(44, 62, 80, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .menu-overlay.active {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Menu mobile - NOUVEAU DESIGN */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 320px;
+            height: 100vh;
+            background: linear-gradient(135deg, var(--white) 0%, #f8f9fa 100%);
+            z-index: 1000;
+            transition: all 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.15);
+            overflow-y: auto;
+        }
+
+        .mobile-menu.active {
+            right: 0;
+            transform: translateX(0);
+        }
+
+        .menu-header {
+            padding: 30px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            background: var(--white);
+        }
+
+        .menu-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .menu-logo i {
+            color: var(--primary);
+        }
+
+        .menu-content {
+            padding: 40px 25px;
+        }
+
+        .mobile-nav-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .mobile-nav-links li {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mobile-nav-links a {
+            display: block;
+            padding: 18px 20px;
+            color: var(--dark);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            border-radius: var(--radius);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mobile-nav-links a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(46, 204, 113, 0.1), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .mobile-nav-links a:hover::before {
+            left: 100%;
+        }
+
+        .mobile-nav-links a:hover {
+            background-color: rgba(46, 204, 113, 0.08);
+            color: var(--primary);
+            transform: translateX(10px);
+        }
+
+        .mobile-nav-links a i {
+            margin-right: 12px;
+            width: 20px;
+            text-align: center;
+            color: var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .mobile-nav-links a:hover i {
+            transform: scale(1.2);
+        }
+
+        .menu-cta {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(46, 204, 113, 0.05);
+            border-radius: var(--radius);
+            text-align: center;
+        }
+
+        .menu-cta p {
+            color: var(--dark);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .menu-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .menu-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(46, 204, 113, 0.1);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .menu-social a:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* Hero Content */
+        .hero-content {
+            width: 100%;
+            max-width: 700px;
+            animation: fadeInUp 1s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+            line-height: 1.1;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 35px;
+            opacity: 0.9;
+            line-height: 1.8;
+        }
+
+        /* Section Jus */
+        .juices-section {
+            background-color: var(--white);
+        }
+
+        .juices-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 35px;
+            margin-top: 40px;
+        }
+
+        .juice-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .juice-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(86, 121, 66, 0.15);
+        }
+
+        .juice-image {
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .juice-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .juice-card:hover .juice-image img {
+            transform: scale(1.05);
+        }
+
+        .juice-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .juice-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: var(--dark);
+        }
+
+        .juice-content p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .price-table {
+            margin: 20px 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .price-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .price-table th {
+            background-color: var(--primary);
+            color: var(--white);
+            font-weight: 600;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .price-table td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        /* Section Bienfaits */
+        .benefits-section {
+            background-color: #f8f9fa;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .benefit-card {
+            background-color: var(--white);
+            padding: 35px 30px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            display: inline-block;
+        }
+
+        .benefit-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            color: var(--dark);
+        }
+
+        .benefit-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Section Process */
+        .process-section {
+            background-color: var(--white);
+            position: relative;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--primary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 10px;
+        }
+
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            width: 50%;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            background-color: var(--white);
+            border: 4px solid var(--primary);
+            top: 20px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(odd)::after {
+            right: -12px;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -12px;
+        }
+
+        .timeline-content {
+            padding: 25px;
+            background-color: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .timeline-content h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .timeline-content p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--whatsapp);
+            color: var(--white);
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+            z-index: 998;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            background-color: var(--whatsapp-dark);
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--dark) 0%, #1a2530 100%);
+            color: var(--white);
+            padding: 80px 0 30px;
+            position: relative;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--primary);
+        }
+
+        .footer-section p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .contact-item i {
+            color: var(--primary);
+            width: 20px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 20px;
+            border-radius: 50px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            outline: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+        }
+
+        .newsletter-form button {
+            background-color: var(--primary);
+            color: var(--white);
+            border: none;
+            padding: 0 25px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+
+        .newsletter-form button:hover {
+            background-color: var(--primary-dark);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            margin-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 1024px) {
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            .hero {
+                background-attachment: scroll;
+            }
+            
+            .hero-content {
+                text-align: center;
+                padding: 0 20px;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content p {
+                font-size: 1.1rem;
+            }
+            
+            /* MENU BURGER RESPONSIVE */
+            .burger-btn {
+                display: block;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            nav.scrolled .burger-btn .burger-line {
+                background-color: var(--dark);
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+                left: 0 !important;
+            }
+            
+            .timeline-item::after {
+                left: 18px !important;
+            }
+            
+            section {
+                padding: 80px 0;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .juices-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 24px;
+            }
+            
+            .btn {
+                padding: 12px 24px;
+                font-size: 0.95rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            /* Menu mobile responsive */
+            .mobile-menu {
+                width: 100%;
+                max-width: 320px;
+            }
+            
+            .mobile-nav-links a {
+                padding: 16px 18px;
+                font-size: 1rem;
+            }
+        }
+
+        @media screen and (max-width: 400px) {
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            
+            .price-table th,
+            .price-table td {
+                padding: 8px;
+                font-size: 0.9rem;
+            }
+            
+            .mobile-menu {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/237690598084?text=Bonjour%20Jem'S%20!%20Je%20suis%20intéressé(e)%20par%20vos%20jus%20naturels.%20Pouvez-vous%20me%20renseigner%20?" 
+       class="whatsapp-float" 
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contactez-nous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header & Navigation -->
+    <header class="hero">
+        <nav>
+            <div class="nav-container container">
+                <a href="#" class="logo">
+                    <i class="fas fa-leaf"></i>
+                    Jem<span class="text-primary">'S</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#jus">Nos Jus</a></li>
+                    <li><a href="#benefits">Bienfaits</a></li>
+                    <li><a href="#process">Processus</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="burger-btn" aria-label="Menu de navigation" aria-expanded="false">
+                    <div class="burger-icon">
+                        <span class="burger-line"></span>
+                        <span class="burger-line"></span>
+                        <span class="burger-line"></span>
+                    </div>
+                </button>
+            </div>
+        </nav>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1>La Santé dans le Verre by JEM'S</h1>
+                <p>Découvrez nos jus 100% naturels pressés à froid, élaborés avec passion par Jemima pour votre santé et votre bien-être au quotidien. Fraîcheur garantie, nutriments préservés.</p>
+                <a href="#jus" class="btn">
+                    <i class="fas fa-search"></i>
+                    Découvrir nos saveurs
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Mobile Overlay -->
+    <div class="menu-overlay"></div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu">
+        <div class="menu-header">
+            <a href="#" class="menu-logo">
+                <i class="fas fa-leaf"></i>
+                Jem<span class="text-primary">'S</span>
+            </a>
+            <button class="burger-btn close-menu" aria-label="Fermer le menu">
+                <div class="burger-icon">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </div>
+            </button>
+        </div>
+        
+        <div class="menu-content">
+            <ul class="mobile-nav-links">
+                <li><a href="#jus" class="menu-link">
+                    <i class="fas fa-glass-whiskey"></i>
+                    Nos Jus Bio
+                </a></li>
+                <li><a href="#benefits" class="menu-link">
+                    <i class="fas fa-heart"></i>
+                    Bienfaits Santé
+                </a></li>
+                <li><a href="#process" class="menu-link">
+                    <i class="fas fa-leaf"></i>
+                    Notre Processus
+                </a></li>
+                <li><a href="#contact" class="menu-link">
+                    <i class="fas fa-envelope"></i>
+                    Contact & Livraison
+                </a></li>
+            </ul>
+            
+            <div class="menu-cta">
+                <p>Commandez directement sur WhatsApp</p>
+                <a href="https://wa.me/237690598084" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    Commander maintenant
+                </a>
+            </div>
+            
+            <div class="menu-social">
+                <a href="#" aria-label="Facebook Jem'S" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://wa.me/237690598084" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Jem'S" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" aria-label="Instagram Jem'S" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Jus -->
+    <section id="jus" class="juices-section">
+        <div class="container">
+            <h2 class="section-title">Nos <span class="text-primary">Délicieux</span> Jus Bio</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: #666; font-size: 1.1rem; max-width: 800px; margin: 0 auto 50px;">
+                Tous nos jus sont pressés à froid pour préserver les vitamines, enzymes et saveurs naturelles des fruits et légumes frais.
+            </p>
+            
+            <div class="juices-grid">
+                <!-- Jus 1 - Détox -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #8BC34A;">
+                        <img src="images/jus1.jpeg" alt="Jus Détox - Pomme, Céleri, Gingembre, Citron" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Détox</h3>
+                        <p>Mélange purifiant de pomme, céleri, gingembre et citron. Idéal pour éliminer les toxines et revitaliser l'organisme.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Détox')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Jus 2 - Betterave -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #501026;">
+                        <img src="images/jus2.jpeg" alt="Jus Betterave - Betterave, Citron, Gingembre, Carotte" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Betterave Énergie</h3>
+                        <p>Riche en fer et antioxydants. Betterave, citron, gingembre et carotte pour une énergie durable.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Betterave Énergie')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Jus 3 - Casimango -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #e4851a;">
+                        <img src="images/jus3.jpeg" alt="Jus Casimango - Ananas, Mangue, Fruits tropicaux" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Casimango</h3>
+                        <p>Saveur tropicale rafraîchissante. Ananas et mangue pour un apport en vitamine C et antioxydants.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>1 500 FCFA</td>
+                                    <td>2 000 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Casimango')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 4 - Orange -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #FF9800;">
+                        <img src="images/jus4.jpeg" alt="Jus Orange - Oranges, Mandarines, Gingembre, Carotte" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Orange Vitalité</h3>
+                        <p>Oranges, mandarines, gingembre et carotte. Concentré de vitamine C pour renforcer vos défenses immunitaires.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>1 500 FCFA</td>
+                                    <td>2 000 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Orange Vitalité')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Jus 5 - Ananas -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #f8d50c;">
+                        <img src="images/jus5.jpeg" alt="Jus Ananas - Ananas frais pressé" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Ananas Frais</h3>
+                        <p>Ananas 100% naturel. Riche en bromélaïne pour faciliter la digestion et réduire les inflammations.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>1 000 FCFA</td>
+                                    <td>1 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Ananas Frais')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Jus 6 - Pastèque -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #E91E63;">
+                        <img src="images/jus6.jpeg" alt="Jus Pastèque - Pastèque fraîche pressée" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Pastèque Hydratant</h3>
+                        <p>Pastèque fraîche. Idéal pour l'hydratation, riche en lycopène et excellent pour la circulation sanguine.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>1 500 FCFA</td>
+                                    <td>2 000 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Pastèque Hydratant')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 7 - Ananas Gingembre -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #b92e51;">
+                        <img src="images/ananas rouge.png" alt="Jus Ananas Gingembre - Ananas et Gingembre frais" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Ananas Gingembre</h3>
+                        <p>Ananas et gingembre frais. Combinaison anti-inflammatoire et énergisante parfaite pour l'immunité.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Ananas Gingembre')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 8 - Corossol -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #40c23c;">
+                        <img src="images/corooosole.png" alt="Jus Corossol - Corossol frais pressé" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Corossol Naturel</h3>
+                        <p>Corossol pur. Riche en antioxydants, vitamine C et reconnu pour ses propriétés bénéfiques sur la santé.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Corossol Naturel')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 9 - Goyave -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #e62aa7;">
+                        <img src="images/gollave.png" alt="Jus Goyave - Goyave fraîche pressée" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Goyave Vitaminé</h3>
+                        <p>Goyave fraîche. Exceptionnellement riche en vitamine C, bien plus que les agrumes classiques.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Goyave Vitaminé')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 10 - Papaye Jaune -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #f8f530;">
+                        <img src="images/papa jaune.png" alt="Jus Papaye Jaune - Papaye jaune fraîche" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Papaye Jaune</h3>
+                        <p>Papaye jaune fraîche. Riche en papaïne, une enzyme qui facilite grandement la digestion et l'assimilation des nutriments.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Papaye Jaune')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 11 - Menthe au Lait -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #4de74d;">
+                        <img src="images/jus7.jpeg" alt="Menthe au Lait - Boisson rafraîchissante à la menthe" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Menthe au Lait</h3>
+                        <p>Boisson rafraîchissante à base de menthe fraîche et de lait. Parfaite pour la digestion et la sensation de fraîcheur.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Menthe au Lait')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Jus 12 - Papaye Rouge -->
+                <div class="juice-card">
+                    <div class="juice-image" style="background-color: #e95325;">
+                        <img src="images/papa.png" alt="Jus Papaye Rouge - Papaye rouge fraîche" loading="lazy">
+                    </div>
+                    <div class="juice-content">
+                        <h3>Jus Papaye Rouge</h3>
+                        <p>Papaye rouge fraîche. Riche en lycopène et bêta-carotène, excellente pour la peau et la vision.</p>
+                        <div class="price-table">
+                            <table>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>1 Litre</th>
+                                    <th>1,5 Litres</th>
+                                </tr>
+                                <tr>
+                                    <td>Prix</td>
+                                    <td>2 000 FCFA</td>
+                                    <td>2 500 FCFA</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <button class="btn btn-whatsapp" onclick="orderWhatsApp('Jus Papaye Rouge')">
+                            <i class="fab fa-whatsapp"></i>
+                            Commander
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>  
+
+    <!-- Section Bienfaits -->
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <h2 class="section-title">Les <span class="text-primary">Bienfaits</span> de Nos Jus</h2>
+            <p style="text-align: center; margin-bottom: 60px; color: #666; font-size: 1.1rem; max-width: 800px; margin: 0 auto;">
+                Nos jus pressés à froid conservent tous les nutriments essentiels pour votre santé. Chaque verre est un concentré de vitalité et de bien-être.
+            </p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Santé Cardiaque</h3>
+                    <p>Riches en potassium et antioxydants, nos jus aident à maintenir une pression artérielle saine et à réduire le mauvais cholestérol.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Clarté Mentale</h3>
+                    <p>Les vitamines B et les antioxydants améliorent la concentration, la mémoire et les fonctions cognitives pour une journée productive.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Énergie Naturelle</h3>
+                    <p>Une alternative saine aux boissons énergisantes industrielles. Nos jus apportent une énergie durable sans crash ni effets secondaires.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>Immunité Renforcée</h3>
+                    <p>Vitamines C, D, zinc et antioxydants pour soutenir votre système immunitaire et vous protéger toute l'année.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Process -->
+    <section id="process" class="process-section">
+        <div class="container">
+            <h2 class="section-title">Notre <span class="text-primary">Processus</span> de Fabrication</h2>
+            <p style="text-align: center; margin-bottom: 60px; color: #666; font-size: 1.1rem; max-width: 800px; margin: 0 auto;">
+                Du champ à votre verre, chaque étape est réalisée avec soin pour préserver la qualité et les bienfaits de nos jus naturels.
+            </p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>1. Sélection Rigoureuse</h3>
+                        <p>Nous sélectionnons uniquement des fruits et légumes bio de saison, cultivés localement chez nos agriculteurs partenaires engagés dans une agriculture durable et responsable.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>2. Extraction à Froid</h3>
+                        <p>Pressage lent à moins de 45°C pour préserver tous les nutriments, enzymes vivantes, vitamines et saveurs naturelles. Aucune pasteurisation ni additif.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>3. Conditionnement Immédiat</h3>
+                        <p>Mise en bouteille sous 24h dans des contenants en verre écologiques et recyclables qui protègent la qualité du jus de la lumière et de l'oxydation.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>4. Livraison Fraîcheur</h3>
+                        <p>Expédition éco-responsable dans des emballages isothermes pour garantir une fraîcheur optimale et préserver toutes les qualités nutritionnelles jusqu'à chez vous.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>À Propos de Jem'S</h3>
+                    <p>Depuis 2020, Jem'S crée des jus naturels pressés à froid pour vous apporter santé et vitalité au quotidien. Notre mission : rendre la nutrition saine accessible, délicieuse et respectueuse de l'environnement.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook Jem'S" title="Suivez-nous sur Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/237690598084" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Jem'S" title="Contactez-nous sur WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram Jem'S" title="Suivez-nous sur Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:jemimatalla@gmail.com" aria-label="Email Jem'S" title="Envoyez-nous un email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <div class="footer-links">
+                        <ul>
+                            <li><a href="#jus">Nos Jus Bio</a></li>
+                            <li><a href="#benefits">Bienfaits Santé</a></li>
+                            <li><a href="#process">Notre Processus</a></li>
+                            <li><a href="#contact">Contact & Livraison</a></li>
+                            <li><a href="https://wa.me/237690598084" target="_blank" rel="noopener noreferrer">Commander en ligne</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contactez-nous</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Rue Alpha, Yaoundé Manguier, Cameroun</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+237 690 59 80 84</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>jemimatalla@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Livraison: 8h - 20h, 7j/7</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Abonnez-vous pour recevoir nos nouvelles saveurs, offres spéciales et conseils bien-être exclusifs.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Votre adresse email" required aria-label="Votre adresse email">
+                        <button type="submit" aria-label="S'abonner à la newsletter">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <p style="font-size: 0.85rem; margin-top: 10px; opacity: 0.7;">
+                        Promis, pas de spam. Seulement du contenu utile.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Jem'S Jus Naturels Bio. Tous droits réservés.</p>
+                <p style="margin-top: 10px; font-size: 0.85rem;">
+                    Site conçu avec <i class="fas fa-heart" style="color: var(--primary);"></i> pour votre santé
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Variables globales
+        const burgerBtn = document.querySelector('.burger-btn');
+        const closeMenuBtn = document.querySelector('.close-menu');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const menuOverlay = document.querySelector('.menu-overlay');
+        const menuLinks = document.querySelectorAll('.menu-link');
+        const currentYear = new Date().getFullYear();
+
+        // Fonction pour ouvrir/fermer le menu
+        function toggleMenu() {
+            burgerBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            menuOverlay.classList.toggle('active');
+            burgerBtn.setAttribute('aria-expanded', burgerBtn.classList.contains('active'));
+            
+            // Bloquer/débloquer le scroll du body
+            if (burgerBtn.classList.contains('active')) {
+                document.body.style.overflow = 'hidden';
+                document.body.style.height = '100vh';
+            } else {
+                document.body.style.overflow = '';
+                document.body.style.height = '';
+            }
+        }
+
+        // Ouvrir/fermer le menu avec le burger principal
+        burgerBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMenu();
+        });
+
+        // Fermer le menu avec le bouton de fermeture
+        closeMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleMenu();
+        });
+
+        // Fermer le menu en cliquant sur l'overlay
+        menuOverlay.addEventListener('click', (e) => {
+            if (mobileMenu.classList.contains('active')) {
+                toggleMenu();
+            }
+        });
+
+        // Fermer le menu en cliquant sur un lien
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                setTimeout(() => {
+                    if (mobileMenu.classList.contains('active')) {
+                        toggleMenu();
+                    }
+                }, 300);
+            });
+        });
+
+        // Fermer le menu avec la touche Escape
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                toggleMenu();
+            }
+        });
+
+        // Empêcher la propagation des clics dans le menu mobile
+        mobileMenu.addEventListener('click', (e) => {
+            e.stopPropagation();
+        });
+
+        // Sticky Navigation
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Smooth Scrolling pour tous les liens
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = nav.offsetHeight;
+                    const targetPosition = targetElement.offsetTop - headerHeight - 20;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Fonction de commande WhatsApp
+        function orderWhatsApp(juiceName) {
+            const phoneNumber = '237690598084';
+            const message = `Bonjour Jem'S ! 🍃\n\nJe souhaite commander le jus "${juiceName}".\n\nPouvez-vous me renseigner sur :\n- La disponibilité\n- Les modalités de livraison\n- Les frais de livraison\n- Les délais\n\nMerci beaucoup !`;
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+        }
+
+        // Animation timeline au scroll
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        
+        function checkTimelineAnimation() {
+            const triggerBottom = window.innerHeight * 0.8;
+            
+            timelineItems.forEach(item => {
+                const itemTop = item.getBoundingClientRect().top;
+                
+                if (itemTop < triggerBottom) {
+                    item.classList.add('visible');
+                }
+            });
+        }
+
+        // Animation des cartes de jus
+        const juiceCards = document.querySelectorAll('.juice-card');
+        
+        function animateCards() {
+            const triggerBottom = window.innerHeight * 0.85;
+            
+            juiceCards.forEach((card, index) => {
+                const cardTop = card.getBoundingClientRect().top;
+                
+                if (cardTop < triggerBottom) {
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, index * 100);
+                }
+            });
+        }
+
+        // Newsletter Form
+        const newsletterForm = document.getElementById('newsletterForm');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = this.querySelector('input[type="email"]').value;
+                
+                // Simulation d'envoi
+                this.reset();
+                alert(`Merci ! Vous êtes maintenant inscrit à notre newsletter avec l'adresse : ${email}\n\nVous recevrez bientôt nos actualités et offres spéciales.`);
+            });
+        }
+
+        // Initialisation
+        document.addEventListener('DOMContentLoaded', () => {
+            // Année courante dans le footer
+            document.getElementById('currentYear').textContent = currentYear;
+            
+            // Animation initiale
+            checkTimelineAnimation();
+            animateCards();
+            
+            // Configuration des cartes de jus
+            juiceCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            });
+            
+            // Hero animation
+            const heroContent = document.querySelector('.hero-content');
+            if (heroContent) {
+                heroContent.style.opacity = '0';
+                heroContent.style.transform = 'translateY(30px)';
+                
+                setTimeout(() => {
+                    heroContent.style.transition = 'opacity 1s ease, transform 1s ease';
+                    heroContent.style.opacity = '1';
+                    heroContent.style.transform = 'translateY(0)';
+                }, 300);
+            }
+        });
+
+        // Événements de scroll
+        window.addEventListener('scroll', () => {
+            checkTimelineAnimation();
+            animateCards();
+        });
+
+        // Optimisation pour les mobiles
+        if ('ontouchstart' in window) {
+            document.documentElement.classList.add('touch-device');
+            
+            // Désactiver le hover sur mobile
+            const style = document.createElement('style');
+            style.textContent = `
+                @media (hover: none) and (pointer: coarse) {
+                    .juice-card:hover {
+                        transform: none !important;
+                    }
+                    .benefit-card:hover {
+                        transform: none !important;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+    </script>
+</body>
+</html>
